@@ -1,11 +1,11 @@
 # First Hand-Built Portfolio
 
-Sean August Horvath's first website built from scratch in HTML, CSS, and JavaScript, made from December 2024 to April 2025 while he learned to code with AI. It holds 39 written case studies. It's retired, and still live at [developer-technologist.august.style](https://developer-technologist.august.style/).
+Sean August Horvath's first website built from scratch in HTML, CSS, and JavaScript, made from December 2024 to April 2025 while he learned to code with AI. It holds 38 written case studies. It's retired, and still live at [developer-technologist.august.style](https://developer-technologist.august.style/).
 
 ## What's Here
 
   - `index.html`: the homepage, with case-study tiles you can filter by tag
-  - `_pages/`: the 39 case studies. Jekyll's `pages` collection serves each one at `/<slug>`.
+  - `_pages/`: the 38 case studies. Jekyll's `pages` collection serves each one at `/<slug>`.
   - `base.css`: the one stylesheet every page shares
   - `CONVENTIONS.md`: the modular page system every case study follows
   - `assets/js/`: tag filtering, related projects, slideshows, charts, and parallax
@@ -15,7 +15,7 @@ Sean August Horvath's first website built from scratch in HTML, CSS, and JavaScr
 
   - Plain HTML, CSS, and JavaScript, with no framework. GitHub Pages builds it with Jekyll, only for the clean URLs.
   - Every case study is assembled from the same pre-styled components in `base.css`, in a fixed section order, so a new page needs no new CSS. `CONVENTIONS.md` is the guide.
-  - Images load from this repo through `raw.githubusercontent.com`. 355 of them come from the `new-clean-branch` branch, so that branch stays.
+  - Images load from this repo through `raw.githubusercontent.com`. 349 of them come from the `new-clean-branch` branch, so that branch stays.
   - It was built alongside an MCP tool that let the model screenshot its own HTML and fix the UI in a loop. The `coding-visual-preview-tool` case study covers it.
 
 ## Run It Locally
