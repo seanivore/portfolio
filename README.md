@@ -75,7 +75,7 @@ Want to know more about how something works? Feel free to explore the code or re
 
 ## Get in Touch
 
-- 📧 [horvathaugust@gmail.com](mailto:horvathaugust@gmail.com)
+- 📧 [sean@august.style](mailto:sean@august.style)
 - 🔗 [LinkedIn](https://www.linkedin.com/in/seanivore)
 - 🎨 [Art Gallery](https://www.art.august.style)
 - 🐙 [GitHub](https://github.com/seanivore)

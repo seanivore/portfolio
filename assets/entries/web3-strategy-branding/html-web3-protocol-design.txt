@@ -136,7 +136,7 @@
         <div class="footer-content">
             <a href="../index.html" class="back-to-portfolio">Back to Portfolio</a>
             <div class="footer-contact">
-                <a href="mailto:horvathaugust@gmail.com">horvathaugust@gmail.com</a>
+                <a href="mailto:sean@august.style">sean@august.style</a>
                 <div class="social-links">
                     <a href="https://www.linkedin.com/in/seanivore" target="_blank" rel="noopener noreferrer">LinkedIn</a>
                     <a href="https://www.behance.net/seanivore" target="_blank" rel="noopener noreferrer">Behance</a>
