@@ -39,3 +39,7 @@ rusty-tags.vi
 # Personal, per-machine Claude Code permissions. Accumulates absolute local
 # paths, client filenames, and search patterns from real work — never commit it.
 .claude/settings.local.json
+
+# Personal notes and editor workspace
+.notes/
+*.code-workspace
