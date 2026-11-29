@@ -53,7 +53,7 @@ Example:
     <meta property="og:image" content="thumbnail-url">
     <link rel="stylesheet" href="../base.css">
     <!-- Include Chart.js if needed -->
-    <script src="https://cdn.jsdelivr.net/npm/chart.js"></script>
+    <script src="https://cdn.jsdelivr.net/npm/chart.js@4.6.2"></script>
 </head>
 <body>
     <!-- Navigation -->
@@ -312,7 +312,7 @@ Example of proper section and content-wrap nesting:
 7. **Chart Integration**
    ```html
    <!-- In head section -->
-   <script src="https://cdn.jsdelivr.net/npm/chart.js"></script>
+   <script src="https://cdn.jsdelivr.net/npm/chart.js@4.6.2"></script>
 
    <!-- Before end of body -->
    <script src="../assets/js/charts.js"></script>
@@ -497,7 +497,7 @@ For trend visualization and data relationships, we use Chart.js:
 Setup requirements:
 ```html
 <!-- In head section -->
-<script src="https://cdn.jsdelivr.net/npm/chart.js"></script>
+<script src="https://cdn.jsdelivr.net/npm/chart.js@4.6.2"></script>
 
 <!-- Before end of body -->
 <script src="../assets/js/charts.js"></script>
@@ -568,7 +568,7 @@ For creating dynamic flowcharts and diagrams, we use Mermaid.js:
 Setup requirements:
 ```html
 <!-- In head section -->
-<script src="https://cdn.jsdelivr.net/npm/mermaid/dist/mermaid.min.js"></script>
+<script src="https://cdn.jsdelivr.net/npm/mermaid@12.4.0/dist/mermaid.min.js"></script>
 <script>
     mermaid.initialize({ startOnLoad: true });
 </script>

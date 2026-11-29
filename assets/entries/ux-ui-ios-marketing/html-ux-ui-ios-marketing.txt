@@ -7,7 +7,7 @@
     <meta name="description" content="Case study of three PETA mobile applications: Action App, Animal Rights Stickers, and Bunny Free database">
     <link rel="stylesheet" href="../style.css">
     <link rel="stylesheet" href="4-three-peta-apps.css">
-    <script src="https://cdn.jsdelivr.net/npm/chart.js"></script>
+    <script src="https://cdn.jsdelivr.net/npm/chart.js@4.6.2"></script>
 </head>
 <body>
     <nav class="project-nav">
