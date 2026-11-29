@@ -74,7 +74,7 @@ The source management system ensured both breadth and depth in our coverage, fun
 [image, regular content wrap; alt: Research Augmented Debate Podcast Script Writing]
 https://raw.githubusercontent.com/seanivore/portfolio/refs/heads/portfolio-seanivore/assets/entries/scalable-augmented-generative-podcasts/img-04-scalable-augmented-generative-podcasts.webp
 
-The heart of our system was the automated script generation pipeline, which transformed raw research into engaging, conversational content that felt natural and unforced. But we didn't stop at straightforward content creation – we recognized that even the most well-researched content needs a human touch to truly resonate with audiences. This insight led us to introduce "Theodore" – a hipster character with ADHD who brought complex topics down to earth, adding personality and relatability to our technical discussions.
+The heart of our system was the automated script generation pipeline, which transformed raw research into engaging, conversational content that felt natural and unforced. But we didn't stop at straightforward content creation – we recognized that even the most well-researched content needs a human touch to truly resonate with audiences. This insight led us to introduce "Theodore" – a hipster character who brought complex topics down to earth, adding personality and relatability to our technical discussions.
 
 [image, regular content wrap; alt: Character Theodore VO Production]
 https://raw.githubusercontent.com/seanivore/portfolio/refs/heads/portfolio-seanivore/assets/entries/scalable-augmented-generative-podcasts/img-06-scalable-augmented-generative-podcasts.webp
